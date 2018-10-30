@@ -11,6 +11,7 @@ Below are the initial priority fields of concern:
 - Zone -- What is the hardiness Zones for this plant
 - Days to Germination -- How long after planting is the build up time
 - Days to Harvest -- How long after germination does it typically bear 'fruit' to harvest.
+- Notes -- Anything that should be kept track of
 
 # Approach
 
